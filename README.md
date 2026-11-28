@@ -1,16 +1,45 @@
-## Hi there 👋
+# BUILDEXA
 
-<!--
-**BUILDEXA/BUILDEXA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### BUILD. CREATE. INNOVATE.
 
-Here are some ideas to get you started:
+I'm an independent software developer focused on building practical software solutions and business applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m interested in designing and developing systems that simplify business operations, improve workflows, and help businesses manage their daily activities more efficiently.
+
+## Featured Project
+
+### Aluminum Factoring Management System
+**Status:** Under Development
+
+An integrated business application designed for the aluminum fabrication and factoring industry.
+
+**Planned Core Modules:**
+- Quotations Management
+- Project Statements Management
+- Warehouse & Inventory Management
+- Accessories Management
+
+**Project Role:** Original Concept & System Design
+
+This project aims to bring essential aluminum business operations together in one integrated application.
+
+## Technical Skills
+
+- **Programming Languages:** Python, JavaScript, TypeScript, PHP, C#, Dart
+- **Web Development:** HTML, CSS, React, Node.js
+- **Application Development:** .NET, Flutter
+- **Databases:** MySQL, SQL
+
+## Focus Areas
+
+- Software Development
+- Business Applications
+- Application Engineering
+- System Integration
+- Business Process Solutions
+
+---
+
+*Building practical software solutions, one project at a time.*
+
+**BUILDEXA**
