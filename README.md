@@ -1,3 +1,4 @@
+<img width="2048" height="768" alt="بانر تقني مستقبلي لعلامة BUILDEXA" src="https://github.com/user-attachments/assets/089198eb-0f69-4c28-ad91-46a9a619e371" />
 # BUILDEXA
 
 ### BUILD. CREATE. INNOVATE.
